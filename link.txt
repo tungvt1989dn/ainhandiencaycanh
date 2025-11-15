@@ -1,0 +1,2 @@
+git clone https://huggingface.co/spaces/tungvt1989/plant-recognizer
+
